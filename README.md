@@ -138,7 +138,7 @@ Please keep changes focused and test the login, role permissions, CSV persistenc
 
 ## Author
 
-Developed by [omar-main](https://github.com/omar-main).
+Developed by Group AL for the Object Oriented Development with Java (092025-LKK) module.
 
 ## License
 

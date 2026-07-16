@@ -138,8 +138,7 @@ Please keep changes focused and test the login, role permissions, CSV persistenc
 
 ## Author
 
-**omar-main**  
-Contact: [omarfahim656@gmail.com](mailto:omarfahim656@gmail.com)
+Developed by [omar-main](https://github.com/omar-main).
 
 ## License
 

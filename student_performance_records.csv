@@ -1,0 +1,183 @@
+RecordID,StudentID,StudentName,Program,YearOfStudy,Semester,CourseCode,CourseTitle,CreditHours,Grade,GradePoint
+PR-0001,2025A1234,Alex Tan,Bachelor of Computer Science,2025,Semester 1,CS201,Data Structures,3,A,4.00
+PR-0002,2025A1234,Alex Tan,Bachelor of Computer Science,2025,Semester 1,CS205,Database Systems,3,B+,3.30
+PR-0003,2025A1234,Alex Tan,Bachelor of Computer Science,2025,Semester 1,CS210,Software Engineering I,3,B,3.00
+PR-0004,2025A1234,Alex Tan,Bachelor of Computer Science,2025,Semester 1,MA202,Discrete Mathematics,4,C+,2.30
+PR-0005,2025A1234,Alex Tan,Bachelor of Computer Science,2025,Semester 1,EN201,Academic Writing,2,C,2.00
+PR-0006,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 2,CS113,Data Structures,4,A-,3.70
+PR-0007,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 2,CS205,Database Systems,3,A,4.00
+PR-0008,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 2,CS305,Machine Learning,3,B+,3.30
+PR-0009,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 2,MA210,Linear Algebra,4,B,3.00
+PR-0010,S005,Bob Smith,Bachelor of Statistics,2024,Semester 1,ST201,Probability Theory,3,B-,2.70
+PR-0011,S005,Bob Smith,Bachelor of Statistics,2024,Semester 1,ST205,Statistical Computing,3,C+,2.30
+PR-0012,S005,Bob Smith,Bachelor of Statistics,2024,Semester 1,CS102,Intro to Programming,4,B,3.00
+PR-0014,S019,Nina Miller,Bachelor of History,2025,Semester 2,HIS210,Modern European History,3,B,3.00
+PR-0015,S019,Nina Miller,Bachelor of History,2025,Semester 2,HIS215,Historical Research Methods,3,B-,2.70
+PR-0016,S019,Nina Miller,Bachelor of History,2025,Semester 2,HIS230,Asian Civilizations,3,A-,3.70
+PR-0017,S019,Nina Miller,Bachelor of History,2025,Semester 2,EN205,Advanced Academic Writing,2,B+,3.30
+PR-0018,S002,George Wilson,Bachelor of Literature,2024,Semester 1,LIT201,Introduction to Literature,3,B+,3.30
+PR-0019,S002,George Wilson,Bachelor of Literature,2024,Semester 1,LIT205,Literary Analysis,3,A-,3.70
+PR-0020,S002,George Wilson,Bachelor of Literature,2024,Semester 1,EN201,Academic Writing,2,B,3.00
+PR-0021,S002,George Wilson,Bachelor of Literature,2024,Semester 2,LIT210,World Literature,3,A,4.00
+PR-0022,S002,George Wilson,Bachelor of Literature,2024,Semester 2,LIT215,Creative Writing,3,B+,3.30
+PR-0023,S003,Ivan Wilson,Bachelor of Mathematics,2024,Semester 1,MA201,Calculus I,4,A,4.00
+PR-0024,S003,Ivan Wilson,Bachelor of Mathematics,2024,Semester 1,MA205,Linear Algebra,4,A-,3.70
+PR-0025,S003,Ivan Wilson,Bachelor of Mathematics,2024,Semester 1,PH201,Physics I,3,B+,3.30
+PR-0026,S003,Ivan Wilson,Bachelor of Mathematics,2024,Semester 2,MA210,Calculus II,4,A,4.00
+PR-0027,S003,Ivan Wilson,Bachelor of Mathematics,2024,Semester 2,MA215,Discrete Mathematics,4,A-,3.70
+PR-0028,S004,Ivan Chen,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,B,3.00
+PR-0029,S004,Ivan Chen,Bachelor of Philosophy,2024,Semester 1,PHI205,Ethics,3,B+,3.30
+PR-0030,S004,Ivan Chen,Bachelor of Philosophy,2024,Semester 1,EN201,Academic Writing,2,C+,2.30
+PR-0031,S006,Quinn Chen,Bachelor of Engineering,2025,Semester 1,ENG101,Introduction to Engineering,3,B,3.00
+PR-0032,S006,Quinn Chen,Bachelor of Engineering,2025,Semester 1,MA101,Calculus I,4,B-,2.70
+PR-0033,S006,Quinn Chen,Bachelor of Engineering,2025,Semester 1,PH101,Physics I,3,C+,2.30
+PR-0034,S006,Quinn Chen,Bachelor of Engineering,2025,Semester 2,ENG105,Engineering Design,3,B+,3.30
+PR-0035,S006,Quinn Chen,Bachelor of Engineering,2025,Semester 2,MA105,Calculus II,4,B,3.00
+PR-0036,S007,Oscar Smith,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,C+,2.30
+PR-0037,S007,Oscar Smith,Bachelor of Philosophy,2024,Semester 1,PHI210,Logic,3,B,3.00
+PR-0038,S007,Oscar Smith,Bachelor of Philosophy,2024,Semester 2,PHI215,Metaphysics,3,B-,2.70
+PR-0039,S008,Bob Chen,Bachelor of Engineering,2025,Semester 1,ENG101,Introduction to Engineering,3,B-,2.70
+PR-0040,S008,Bob Chen,Bachelor of Engineering,2025,Semester 1,MA101,Calculus I,4,C+,2.30
+PR-0041,S008,Bob Chen,Bachelor of Engineering,2025,Semester 2,ENG105,Engineering Design,3,B,3.00
+PR-0042,S009,Rachel Davis,Bachelor of Physics,2024,Semester 1,PH201,Physics I,4,A,4.00
+PR-0043,S009,Rachel Davis,Bachelor of Physics,2024,Semester 1,PH205,Physics II,4,A-,3.70
+PR-0044,S009,Rachel Davis,Bachelor of Physics,2024,Semester 1,MA201,Calculus I,4,A,4.00
+PR-0045,S009,Rachel Davis,Bachelor of Physics,2024,Semester 2,PH210,Quantum Mechanics,3,A,4.00
+PR-0046,S009,Rachel Davis,Bachelor of Physics,2024,Semester 2,PH215,Thermodynamics,3,B+,3.30
+PR-0047,S010,Charlie Miller,Bachelor of Computer Science,2025,Semester 1,CS101,Introduction to Programming,4,A-,3.70
+PR-0048,S010,Charlie Miller,Bachelor of Computer Science,2025,Semester 1,MA101,Calculus I,4,B+,3.30
+PR-0049,S010,Charlie Miller,Bachelor of Computer Science,2025,Semester 1,EN101,English Composition,2,B,3.00
+PR-0050,S010,Charlie Miller,Bachelor of Computer Science,2025,Semester 2,CS105,Data Structures,3,A,4.00
+PR-0051,S010,Charlie Miller,Bachelor of Computer Science,2025,Semester 2,CS110,Algorithms,3,A-,3.70
+PR-0052,S011,Charlie Brown,Bachelor of Engineering,2024,Semester 1,ENG201,Mechanical Engineering,3,B+,3.30
+PR-0053,S011,Charlie Brown,Bachelor of Engineering,2024,Semester 1,ENG205,Electrical Engineering,3,B,3.00
+PR-0054,S011,Charlie Brown,Bachelor of Engineering,2024,Semester 2,ENG210,Civil Engineering,3,A-,3.70
+PR-0055,S012,Quinn Chen,Bachelor of Engineering,2024,Semester 1,ENG201,Mechanical Engineering,3,B,3.00
+PR-0056,S012,Quinn Chen,Bachelor of Engineering,2024,Semester 1,MA201,Calculus I,4,B-,2.70
+PR-0057,S012,Quinn Chen,Bachelor of Engineering,2024,Semester 2,ENG205,Electrical Engineering,3,B+,3.30
+PR-0058,S013,Ivan Lee,Bachelor of Engineering,2024,Semester 1,ENG201,Mechanical Engineering,3,A-,3.70
+PR-0059,S013,Ivan Lee,Bachelor of Engineering,2024,Semester 1,PH201,Physics I,3,A,4.00
+PR-0060,S013,Ivan Lee,Bachelor of Engineering,2024,Semester 2,ENG210,Civil Engineering,3,A,4.00
+PR-0061,S014,Diana Brown,Bachelor of Economics,2025,Semester 1,ECO201,Microeconomics,3,B+,3.30
+PR-0062,S014,Diana Brown,Bachelor of Economics,2025,Semester 1,ECO205,Macroeconomics,3,B,3.00
+PR-0063,S014,Diana Brown,Bachelor of Economics,2025,Semester 1,MA101,Calculus I,4,C+,2.30
+PR-0064,S014,Diana Brown,Bachelor of Economics,2025,Semester 2,ECO210,Econometrics,3,B-,2.70
+PR-0065,S015,Alice Wilson,Bachelor of Engineering,2025,Semester 1,ENG101,Introduction to Engineering,3,A-,3.70
+PR-0066,S015,Alice Wilson,Bachelor of Engineering,2025,Semester 1,MA101,Calculus I,4,A,4.00
+PR-0067,S015,Alice Wilson,Bachelor of Engineering,2025,Semester 2,ENG105,Engineering Design,3,A,4.00
+PR-0068,S016,Bob Smith,Bachelor of History,2024,Semester 1,HIS201,World History,3,B,3.00
+PR-0069,S016,Bob Smith,Bachelor of History,2024,Semester 1,HIS205,American History,3,B-,2.70
+PR-0070,S016,Bob Smith,Bachelor of History,2024,Semester 2,HIS210,Modern European History,3,C+,2.30
+PR-0071,S017,Alice Johnson,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,B+,3.30
+PR-0072,S017,Alice Johnson,Bachelor of Philosophy,2024,Semester 1,PHI205,Ethics,3,B,3.00
+PR-0073,S017,Alice Johnson,Bachelor of Philosophy,2024,Semester 2,PHI210,Logic,3,B-,2.70
+PR-0074,S018,Julia Davis,Bachelor of Mathematics,2024,Semester 1,MA201,Calculus I,4,F,0.00
+PR-0075,S018,Julia Davis,Bachelor of Mathematics,2024,Semester 1,MA205,Linear Algebra,4,F,0.00
+PR-0076,S018,Julia Davis,Bachelor of Mathematics,2024,Semester 2,MA210,Calculus II,4,F,0.00
+PR-0077,S018,Julia Davis,Bachelor of Mathematics,2024,Semester 2,MA215,Discrete Mathematics,4,F,0.00
+PR-0078,S020,Rachel Miller,Bachelor of Biology,2024,Semester 1,BIO201,General Biology,4,A-,3.70
+PR-0079,S020,Rachel Miller,Bachelor of Biology,2024,Semester 1,BIO205,Cell Biology,3,B+,3.30
+PR-0080,S020,Rachel Miller,Bachelor of Biology,2024,Semester 1,CH201,Chemistry I,3,B,3.00
+PR-0081,S020,Rachel Miller,Bachelor of Biology,2024,Semester 2,BIO210,Genetics,3,A,4.00
+PR-0082,S020,Rachel Miller,Bachelor of Biology,2024,Semester 2,BIO215,Ecology,3,A-,3.70
+PR-0083,S021,Rachel Miller,Bachelor of History,2025,Semester 1,HIS201,World History,3,B-,2.70
+PR-0084,S021,Rachel Miller,Bachelor of History,2025,Semester 1,EN101,English Composition,2,C+,2.30
+PR-0085,S021,Rachel Miller,Bachelor of History,2025,Semester 2,HIS205,American History,3,B,3.00
+PR-0086,S022,Ivan Smith,Bachelor of Mathematics,2024,Semester 1,MA301,Advanced Calculus,4,A,4.00
+PR-0087,S022,Ivan Smith,Bachelor of Mathematics,2024,Semester 1,MA305,Abstract Algebra,4,A-,3.70
+PR-0088,S022,Ivan Smith,Bachelor of Mathematics,2024,Semester 2,MA310,Real Analysis,4,A,4.00
+PR-0089,S022,Ivan Smith,Bachelor of Mathematics,2024,Semester 2,MA315,Topology,3,A-,3.70
+PR-0090,S023,Nina Taylor,Bachelor of Engineering,2024,Semester 1,ENG201,Mechanical Engineering,3,A,4.00
+PR-0091,S023,Nina Taylor,Bachelor of Engineering,2024,Semester 1,ENG205,Electrical Engineering,3,A-,3.70
+PR-0092,S023,Nina Taylor,Bachelor of Engineering,2024,Semester 2,ENG210,Civil Engineering,3,A,4.00
+PR-0093,S024,Quinn Brown,Bachelor of Physics,2024,Semester 1,PH201,Physics I,4,B+,3.30
+PR-0094,S024,Quinn Brown,Bachelor of Physics,2024,Semester 1,PH205,Physics II,4,B,3.00
+PR-0095,S024,Quinn Brown,Bachelor of Physics,2024,Semester 2,PH210,Quantum Mechanics,3,B+,3.30
+PR-0096,S025,Paula Taylor,Bachelor of Statistics,2024,Semester 1,ST201,Probability Theory,3,A-,3.70
+PR-0097,S025,Paula Taylor,Bachelor of Statistics,2024,Semester 1,ST205,Statistical Computing,3,A,4.00
+PR-0098,S025,Paula Taylor,Bachelor of Statistics,2024,Semester 2,ST210,Regression Analysis,3,A-,3.70
+PR-0099,S025,Paula Taylor,Bachelor of Statistics,2024,Semester 2,ST215,Time Series Analysis,3,A,4.00
+PR-0100,S026,Fiona Lee,Bachelor of Engineering,2025,Semester 1,ENG101,Introduction to Engineering,3,B+,3.30
+PR-0101,S026,Fiona Lee,Bachelor of Engineering,2025,Semester 1,MA101,Calculus I,4,B,3.00
+PR-0102,S026,Fiona Lee,Bachelor of Engineering,2025,Semester 2,ENG105,Engineering Design,3,B+,3.30
+PR-0103,S027,Michael Wilson,Bachelor of Mathematics,2024,Semester 1,MA201,Calculus I,4,B,3.00
+PR-0104,S027,Michael Wilson,Bachelor of Mathematics,2024,Semester 1,MA205,Linear Algebra,4,B-,2.70
+PR-0105,S027,Michael Wilson,Bachelor of Mathematics,2024,Semester 2,MA210,Calculus II,4,B+,3.30
+PR-0106,S028,Laura Lee,Bachelor of Mathematics,2024,Semester 1,MA201,Calculus I,4,A-,3.70
+PR-0107,S028,Laura Lee,Bachelor of Mathematics,2024,Semester 1,MA205,Linear Algebra,4,A,4.00
+PR-0108,S028,Laura Lee,Bachelor of Mathematics,2024,Semester 2,MA210,Calculus II,4,A-,3.70
+PR-0109,S029,Tina Kumar,Bachelor of Literature,2024,Semester 1,LIT201,Introduction to Literature,3,A,4.00
+PR-0110,S029,Tina Kumar,Bachelor of Literature,2024,Semester 1,LIT205,Literary Analysis,3,A-,3.70
+PR-0111,S029,Tina Kumar,Bachelor of Literature,2024,Semester 2,LIT210,World Literature,3,A,4.00
+PR-0112,S030,Quinn Wilson,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,B,3.00
+PR-0113,S030,Quinn Wilson,Bachelor of Philosophy,2024,Semester 1,PHI205,Ethics,3,B-,2.70
+PR-0114,S030,Quinn Wilson,Bachelor of Philosophy,2024,Semester 2,PHI210,Logic,3,B,3.00
+PR-0115,S031,Alice Brown,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,A-,3.70
+PR-0116,S031,Alice Brown,Bachelor of Philosophy,2024,Semester 1,PHI205,Ethics,3,A,4.00
+PR-0117,S031,Alice Brown,Bachelor of Philosophy,2024,Semester 2,PHI210,Logic,3,A-,3.70
+PR-0118,S032,Paula Kumar,Bachelor of History,2024,Semester 1,HIS201,World History,3,A,4.00
+PR-0119,S032,Paula Kumar,Bachelor of History,2024,Semester 1,HIS205,American History,3,A-,3.70
+PR-0120,S032,Paula Kumar,Bachelor of History,2024,Semester 2,HIS210,Modern European History,3,A,4.00
+PR-0121,S033,Fiona Chen,Bachelor of Economics,2024,Semester 1,ECO201,Microeconomics,3,A-,3.70
+PR-0122,S033,Fiona Chen,Bachelor of Economics,2024,Semester 1,ECO205,Macroeconomics,3,A,4.00
+PR-0123,S033,Fiona Chen,Bachelor of Economics,2024,Semester 2,ECO210,Econometrics,3,A-,3.70
+PR-0124,S034,Rachel Taylor,Bachelor of Mathematics,2024,Semester 1,MA201,Calculus I,4,B+,3.30
+PR-0125,S034,Rachel Taylor,Bachelor of Mathematics,2024,Semester 1,MA205,Linear Algebra,4,B,3.00
+PR-0126,S034,Rachel Taylor,Bachelor of Mathematics,2024,Semester 2,MA210,Calculus II,4,B+,3.30
+PR-0127,S035,Quinn Brown,Bachelor of Engineering,2025,Semester 1,ENG101,Introduction to Engineering,3,C+,2.30
+PR-0128,S035,Quinn Brown,Bachelor of Engineering,2025,Semester 1,MA101,Calculus I,4,C,2.00
+PR-0129,S035,Quinn Brown,Bachelor of Engineering,2025,Semester 2,ENG105,Engineering Design,3,B-,2.70
+PR-0130,S036,Paula Miller,Bachelor of History,2024,Semester 1,HIS201,World History,3,B+,3.30
+PR-0131,S036,Paula Miller,Bachelor of History,2024,Semester 1,HIS205,American History,3,B,3.00
+PR-0132,S036,Paula Miller,Bachelor of History,2024,Semester 2,HIS210,Modern European History,3,B+,3.30
+PR-0133,S037,Sam Chen,Bachelor of Computer Science,2024,Semester 1,CS201,Data Structures,3,A,4.00
+PR-0134,S037,Sam Chen,Bachelor of Computer Science,2024,Semester 1,CS205,Database Systems,3,A-,3.70
+PR-0135,S037,Sam Chen,Bachelor of Computer Science,2024,Semester 2,CS210,Software Engineering,3,A,4.00
+PR-0136,S037,Sam Chen,Bachelor of Computer Science,2024,Semester 2,CS215,Operating Systems,3,A-,3.70
+PR-0137,S038,Bob Chen,Bachelor of Philosophy,2024,Semester 1,PHI201,Introduction to Philosophy,3,B-,2.70
+PR-0138,S038,Bob Chen,Bachelor of Philosophy,2024,Semester 1,PHI205,Ethics,3,C+,2.30
+PR-0139,S038,Bob Chen,Bachelor of Philosophy,2024,Semester 2,PHI210,Logic,3,B,3.00
+PR-0140,S039,Rachel Miller,Bachelor of Philosophy,2025,Semester 1,PHI201,Introduction to Philosophy,3,B,3.00
+PR-0141,S039,Rachel Miller,Bachelor of Philosophy,2025,Semester 1,EN101,English Composition,2,B-,2.70
+PR-0142,S040,Quinn Smith,Bachelor of Biology,2024,Semester 1,BIO201,General Biology,4,B+,3.30
+PR-0143,S040,Quinn Smith,Bachelor of Biology,2024,Semester 1,BIO205,Cell Biology,3,B,3.00
+PR-0144,S040,Quinn Smith,Bachelor of Biology,2024,Semester 2,BIO210,Genetics,3,B+,3.30
+PR-0145,S041,Diana Chen,Bachelor of Physics,2025,Semester 1,PH101,Physics I,4,A-,3.70
+PR-0146,S041,Diana Chen,Bachelor of Physics,2025,Semester 1,MA101,Calculus I,4,A,4.00
+PR-0147,S041,Diana Chen,Bachelor of Physics,2025,Semester 2,PH105,Physics II,4,A-,3.70
+PR-0148,S042,Alice Smith,Bachelor of Literature,2024,Semester 1,LIT201,Introduction to Literature,3,A,4.00
+PR-0149,S042,Alice Smith,Bachelor of Literature,2024,Semester 1,LIT205,Literary Analysis,3,A-,3.70
+PR-0150,S042,Alice Smith,Bachelor of Literature,2024,Semester 2,LIT210,World Literature,3,A,4.00
+PR-0151,S043,Ivan Chen,Bachelor of Economics,2024,Semester 1,ECO201,Microeconomics,3,B+,3.30
+PR-0152,S043,Ivan Chen,Bachelor of Economics,2024,Semester 1,ECO205,Macroeconomics,3,B,3.00
+PR-0153,S043,Ivan Chen,Bachelor of Economics,2024,Semester 2,ECO210,Econometrics,3,B+,3.30
+PR-0154,S044,Tina Miller,Bachelor of Economics,2024,Semester 1,ECO201,Microeconomics,3,A-,3.70
+PR-0155,S044,Tina Miller,Bachelor of Economics,2024,Semester 1,ECO205,Macroeconomics,3,A,4.00
+PR-0156,S044,Tina Miller,Bachelor of Economics,2024,Semester 2,ECO210,Econometrics,3,A-,3.70
+PR-0157,S045,Diana Taylor,Bachelor of Economics,2025,Semester 1,ECO101,Introduction to Economics,3,B,3.00
+PR-0158,S045,Diana Taylor,Bachelor of Economics,2025,Semester 1,MA101,Calculus I,4,B-,2.70
+PR-0159,S045,Diana Taylor,Bachelor of Economics,2025,Semester 2,ECO105,Microeconomics,3,B+,3.30
+PR-0160,S046,Ethan Lee,Bachelor of Statistics,2024,Semester 1,ST201,Probability Theory,3,A,4.00
+PR-0161,S046,Ethan Lee,Bachelor of Statistics,2024,Semester 1,ST205,Statistical Computing,3,A-,3.70
+PR-0162,S046,Ethan Lee,Bachelor of Statistics,2024,Semester 2,ST210,Regression Analysis,3,A,4.00
+PR-0163,S047,Bob Lee,Bachelor of Physics,2024,Semester 1,PH201,Physics I,4,B,3.00
+PR-0164,S047,Bob Lee,Bachelor of Physics,2024,Semester 1,PH205,Physics II,4,B-,2.70
+PR-0165,S047,Bob Lee,Bachelor of Physics,2024,Semester 2,PH210,Quantum Mechanics,3,B+,3.30
+PR-0166,S048,Bob Smith,Bachelor of Statistics,2025,Semester 1,ST101,Introduction to Statistics,3,B-,2.70
+PR-0167,S048,Bob Smith,Bachelor of Statistics,2025,Semester 1,MA101,Calculus I,4,C+,2.30
+PR-0168,S048,Bob Smith,Bachelor of Statistics,2025,Semester 2,ST105,Probability Theory,3,B,3.00
+PR-0169,S049,Alice Kumar,Bachelor of Physics,2024,Semester 1,PH201,Physics I,4,A-,3.70
+PR-0170,S049,Alice Kumar,Bachelor of Physics,2024,Semester 1,PH205,Physics II,4,A,4.00
+PR-0171,S049,Alice Kumar,Bachelor of Physics,2024,Semester 2,PH210,Quantum Mechanics,3,A-,3.70
+PR-0172,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 1,CS201,Data Structures,3,A,4.00
+PR-0173,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 1,CS205,Database Systems,3,A-,3.70
+PR-0174,S001,Fiona Smith,Bachelor of Computer Science,2024,Semester 1,MA201,Calculus I,4,A,4.00
+PR-0175,S005,Bob Smith,Bachelor of Statistics,2024,Semester 2,ST210,Regression Analysis,3,B,3.00
+PR-0176,S005,Bob Smith,Bachelor of Statistics,2024,Semester 2,ST215,Time Series Analysis,3,B-,2.70
+PR-0177,S005,Bob Smith,Bachelor of Statistics,2024,Semester 2,MA210,Calculus II,4,C+,2.30
+PR-0178,S019,Nina Miller,Bachelor of History,2025,Semester 1,HIS201,World History,3,B+,3.30
+PR-0179,S019,Nina Miller,Bachelor of History,2025,Semester 1,HIS205,American History,3,B,3.00
+PR-0180,S019,Nina Miller,Bachelor of History,2025,Semester 1,EN201,Academic Writing,2,B-,2.70
+PR-0181,S022,Ivan Smith,Bachelor of Mathematics,2024,Special Term,MA320,Number Theory,3,A-,3.70
+PR-0182,S022,Ivan Smith,Bachelor of Mathematics,2024,Special Term,MA325,Mathematical Modeling,3,A,4.00
+PR-0183,S022,Ivan Smith,Bachelor of Mathematics,2025,Special Term,MA330,Complex Analysis,4,A-,3.70

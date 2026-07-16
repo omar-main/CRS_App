@@ -1,0 +1,25 @@
+# Java / Ant build output
+build/
+dist/
+*.class
+
+# NetBeans user-specific files
+nbproject/private/
+
+# Editor and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Redundant local dependency distributions and copies
+javamail1_4_7/
+CRS_App/
+
+# Temporary and backup data files
+*.new
+course_information-APU-LP-0650 (1).csv
+
+# Generated reports and logs
+*.pdf
+*.log

@@ -125,17 +125,6 @@ CRS_App/
 
 This project is intended for educational and demonstration use. Account passwords are hashed with MD5 for compatibility with the current data set; MD5 is not suitable for a production authentication system. Before a real deployment, migrate password storage to a modern adaptive hash such as Argon2, bcrypt, or scrypt, move records to a secured database, remove sample personal data, and manage secrets outside the source tree.
 
-## Contributing
-
-Contributions are welcome. To propose an improvement:
-
-1. Fork the repository.
-2. Create a feature branch: `git checkout -b feature/your-feature`.
-3. Commit your changes with a clear message.
-4. Push the branch and open a pull request.
-
-Please keep changes focused and test the login, role permissions, CSV persistence, and report generation paths affected by your work.
-
 ## Author
 
 Developed by Group AL for the Object Oriented Development with Java (092025-LKK) module.
